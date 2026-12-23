@@ -15,8 +15,6 @@ My experience spans enterprise AI deployment, client implementations, workflow a
 ## Tools I use
 
 - **Data & analytics:** Python, SQL, Power BI, Metabase, MATLAB
-- **Product & business platforms:** Shopify, Salesforce (SFDC), SAP S/4HANA
-- **AI & voice platforms:** Hugging Face, ComfyUI, LiveKit, Twilio
 - **AI-assisted building & design:** Claude Code, Codex, Git, Figma
 
 ## How I approach product problems
